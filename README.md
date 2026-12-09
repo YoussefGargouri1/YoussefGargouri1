@@ -7,5 +7,5 @@ langs           python / typescript / rust / go
 focus           infra / distributed systems
 building        fennec / dominus / diagnosis
 proficiency     kubernetes / system design
-reach           <a href="https://www.linkedin.com/in/youssef-g-a87887293/">linkedin</a> / <a href="https://x.com/YoussefGargour6">x</a>
+reach           <a href="https://www.linkedin.com/in/youssef-g-a87887293/">linkedin ↗</a>   <a href="https://x.com/YoussefGargour6">x ↗</a>
 </pre>
